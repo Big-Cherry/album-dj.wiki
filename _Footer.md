@@ -1,5 +1,4 @@
 
-***
 Copyright © 2020 BigCherry Team
 
 All rights reserved.
